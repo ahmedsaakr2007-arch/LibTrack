@@ -70,9 +70,6 @@ Saved to `libtrack.db` next to the program, together with the demo clock, so a l
 
 No member records, no fines, no reservations, and the clock is a day number of the month rather than a real date.
 
-## Licence
-
-MIT, in [LICENSE](LICENSE).
 
 ## Author
 
