@@ -1,3 +1,4 @@
+#error "gate proof: this line must stop the build"
 // LibTrack - library loans in C++
 #include <fstream>
 #include <iomanip>
